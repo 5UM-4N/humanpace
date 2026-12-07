@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanpace"
+version = "0.1.0"
+description = "Human-paced typing and mouse movement for Playwright (sync and async). Curved cursor paths, natural keystroke rhythm, corrected typos, seedable."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["playwright>=1.40"]
+keywords = ["playwright", "human", "typing", "mouse", "cursor", "demo", "screen-recording", "testing"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/PRIMITIFA/humanpace"
+Issues = "https://github.com/PRIMITIFA/humanpace/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+humanpace = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["UP006", "UP035", "UP045"]  # keep typing.List/Optional: Python 3.9 runtime aliases
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
