@@ -9,11 +9,9 @@ Left: plain Playwright teleports the cursor and types at a fixed beat. Right: hu
 ## Quickstart
 
 ```bash
-pip install git+https://github.com/PRIMITIFA/humanpace
+pip install humanpace
 playwright install chromium
 ```
-
-A PyPI release (`pip install humanpace`) is coming soon.
 
 ```python
 from humanpace import Human
