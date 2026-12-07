@@ -12,7 +12,7 @@ Good places to start: issues labelled `good first issue`. Not sure about somethi
 Rules of thumb:
 - Planning code goes in `plan.py` (pure, no browser, easy to test). Playwright calls go in `driver.py`.
 - New behaviour needs a test. Randomness takes a `random.Random`, so tests can be seeded.
-- Python 3.9+ must keep working.
+- Python 3.10+ must keep working.
 
 AI-assisted PRs are welcome. Please read and run what you submit, and keep the diff focused.
 
