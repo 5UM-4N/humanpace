@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "humanpace"
-version = "0.1.0"
+version = "0.1.1"
 description = "Human-like mouse movement and typing for Playwright in Python (sync and async). Bezier cursor paths, natural keystroke rhythm, corrected typos, seedable. A ghost-cursor style library for Python."
 readme = "README.md"
 license = { text = "MIT" }
