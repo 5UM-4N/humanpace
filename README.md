@@ -1,6 +1,6 @@
-# humanpace
+# humanpace: human-like mouse movement and typing for Playwright (Python)
 
-Type and move the mouse at a human pace in Playwright. Python, sync and async, one dependency.
+humanpace moves the mouse along curved paths and types with a natural rhythm in Playwright for Python. It works with the sync and async APIs and has one dependency. If you came looking for a ghost-cursor style library for Python Playwright, this is it, and it also types.
 
 ![plain Playwright vs humanpace](docs/demo.gif)
 
@@ -50,9 +50,11 @@ Methods: `click(target)`, `type(target, text, click=True)`, `move_to(x, y)`. `ta
 
 The planning code is plain functions with no browser (`mouse_path`, `typing_plan`, `click_point`), so you can reuse it with other tools. See `src/humanpace/plan.py`.
 
-## Why another one
+## Why
 
-[ghost-cursor](https://github.com/Xetera/ghost-cursor) and its ports do great mouse paths for Puppeteer. humanpace is Python and Playwright first, has no extra math dependencies, and adds human typing, which the cursor libraries leave out.
+Playwright's `page.mouse.move()` jumps in a straight line and `page.type()` hits every key on the same beat. That looks wrong in product demos and screen recordings, and it hides bugs that only show up with real pacing, like hover menus and debounced inputs. humanpace fixes the pacing without making you write your own Bezier or Fitts's law code.
+
+[ghost-cursor](https://github.com/Xetera/ghost-cursor) and its ports do great mouse paths for Puppeteer. humanpace is Python and Playwright first, has no extra math dependencies, and adds human typing (a typing simulator with corrected typos), which the cursor libraries leave out.
 
 ## Use it responsibly
 
